@@ -104,7 +104,7 @@ Creemos que una buena idea, bien ejecutada, puede competir desde cualquier lugar
 <div align="center">
 
 🌐 **Web:** https://surbytes.netlify.app/  
-💼 **LinkedIn:** https://www.linkedin.com/in/exequiel-munoz-dev  
+💼 **LinkedIn:**https://www.linkedin.com/company/surbyte-s/?viewAsMember=true
 📧 **Email:** jose.exe.munoz@gmail.com  
 
 </div>
